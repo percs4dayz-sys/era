@@ -1,0 +1,17 @@
+﻿# build artifacts
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+*.iml
+
+# ide
+.idea/
+.vscode/
+
+# os
+Thumbs.db
+.DS_Store
+!reference/*.apk
